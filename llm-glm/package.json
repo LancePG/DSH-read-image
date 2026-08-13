@@ -1,0 +1,21 @@
+{
+  "name": "@deepseek-ai/dsh-llm-glm",
+  "description": "OpenAI-compatible LLM adapter for Zhipu GLM (open.bigmodel.cn) with image input, for the DeepSeek Harness",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    }
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "^0.1.0-rc.6",
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "dependencies": {
+    "eventsource-parser": "^3.1.0",
+    "@deepseek-ai/schemastery": "^3.18.1"
+  }
+}
