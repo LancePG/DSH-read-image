@@ -5,7 +5,6 @@ a plugin + a skill that let a **text-only** main model "see" images through a se
 model, plus an OpenAI-compatible LLM adapter that lets a vision model receive uploaded images
 directly.
 
-> 中文：给 DeepSeek Harness 加“看图”能力 —— 插件 + skill + 视觉模型适配器。
 
 ## What's inside
 
